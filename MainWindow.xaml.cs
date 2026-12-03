@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using prakt11_TRPO.Pages;
+using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -19,6 +20,8 @@ namespace prakt11_TRPO
         public MainWindow ()
         {
             InitializeComponent( );
+            frame.Navigate(new HomePage())
+                ;
         }
     }
 }

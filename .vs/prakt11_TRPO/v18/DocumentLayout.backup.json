@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\classes\\documentaccessproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:classes\\documentaccessproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\classes\\documentaccessfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:classes\\documentaccessfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\pages\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:pages\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T08:56:22.495Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Pages\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\HomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Pages\\HomePage.xaml.cs",
+              "RelativeToolTip": "Pages\\HomePage.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:39:09.939Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Pages\\HomePage.xaml",
+              "RelativeDocumentMoniker": "Pages\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Pages\\HomePage.xaml",
+              "RelativeToolTip": "Pages\\HomePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T08:34:35.532Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:56:20.31Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DocumentAccessFacade.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Classes\\DocumentAccessFacade.cs",
+              "RelativeDocumentMoniker": "Classes\\DocumentAccessFacade.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Classes\\DocumentAccessFacade.cs",
+              "RelativeToolTip": "Classes\\DocumentAccessFacade.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:50:02.721Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DocumentAccessProxy.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Classes\\DocumentAccessProxy.cs",
+              "RelativeDocumentMoniker": "Classes\\DocumentAccessProxy.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Classes\\DocumentAccessProxy.cs",
+              "RelativeToolTip": "Classes\\DocumentAccessProxy.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T06:51:02.683Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Classes\\User.cs",
+              "RelativeDocumentMoniker": "Classes\\User.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Classes\\User.cs",
+              "RelativeToolTip": "Classes\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T06:51:02.714Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

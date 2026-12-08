@@ -1,21 +1,49 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\",
+  "WorkspaceRootPath": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\classes\\documentaccessfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:classes\\documentaccessfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\classes\\documentreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:classes\\documentreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\classes\\documentaccessproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\pages\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:pages\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\pages\\readpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:pages\\readpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\pages\\readpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:pages\\readpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\classes\\documentaccessproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:classes\\documentaccessproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\st310-05\\desktop\\prakt11_trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\classes\\idocumentaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:classes\\idocumentaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|c:\\users\\leshu\\desktop\\prakt11_trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F35CE05D-F3CD-433A-81B3-2A3A256D660C}|prakt11_TRPO.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -26,17 +54,117 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReadPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Pages\\ReadPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ReadPage.xaml",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Pages\\ReadPage.xaml",
+              "RelativeToolTip": "Pages\\ReadPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T12:35:46.537Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDocumentAccess.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Classes\\IDocumentAccess.cs",
+              "RelativeDocumentMoniker": "Classes\\IDocumentAccess.cs",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Classes\\IDocumentAccess.cs",
+              "RelativeToolTip": "Classes\\IDocumentAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T12:32:50.261Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DocumentReader.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Classes\\DocumentReader.cs",
+              "RelativeDocumentMoniker": "Classes\\DocumentReader.cs",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Classes\\DocumentReader.cs",
+              "RelativeToolTip": "Classes\\DocumentReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T12:32:48.363Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DocumentAccessFacade.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Classes\\DocumentAccessFacade.cs",
+              "RelativeDocumentMoniker": "Classes\\DocumentAccessFacade.cs",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Classes\\DocumentAccessFacade.cs",
+              "RelativeToolTip": "Classes\\DocumentAccessFacade.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T12:18:40.092Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Pages\\HomePage.xaml",
+              "RelativeDocumentMoniker": "Pages\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Pages\\HomePage.xaml",
+              "RelativeToolTip": "Pages\\HomePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T12:16:46.555Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReadPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Pages\\ReadPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ReadPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Pages\\ReadPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ReadPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T12:44:33.359Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Pages\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\HomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Pages\\HomePage.xaml.cs",
+              "RelativeToolTip": "Pages\\HomePage.xaml.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwEEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T12:18:02.084Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "DocumentAccessProxy.cs",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Classes\\DocumentAccessProxy.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Classes\\DocumentAccessProxy.cs",
               "RelativeDocumentMoniker": "Classes\\DocumentAccessProxy.cs",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Classes\\DocumentAccessProxy.cs",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Classes\\DocumentAccessProxy.cs",
               "RelativeToolTip": "Classes\\DocumentAccessProxy.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T06:51:02.683Z",
               "EditorCaption": "",
@@ -44,11 +172,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 8,
               "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Classes\\User.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Classes\\User.cs",
               "RelativeDocumentMoniker": "Classes\\User.cs",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\Classes\\User.cs",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\Classes\\User.cs",
               "RelativeToolTip": "Classes\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -58,11 +186,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 9,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\MainWindow.xaml",
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-03T06:51:02.714Z",
@@ -71,11 +199,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_TRPO\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Leshu\\Desktop\\prakt11_TRPO\\MainWindow.xaml.cs",
               "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

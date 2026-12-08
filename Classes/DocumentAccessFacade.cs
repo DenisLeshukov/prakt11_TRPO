@@ -20,9 +20,7 @@ namespace prakt11_TRPO.Classes
             var files = Directory.EnumerateFiles(path, "*", SearchOption.AllDirectories)
                          .Select(Path.GetFileName)
                          .ToList();
-
-            Console.WriteLine($"Найдено файлов: {files.Count}");
-            return filenames;
+            return files;
             
 
         }

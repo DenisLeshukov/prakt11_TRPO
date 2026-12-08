@@ -18,7 +18,7 @@
             <RowDefinition/>
             <RowDefinition/>
         </Grid.RowDefinitions>
-        <ListView Grid.Column="0"  Grid.Row="0" Grid.RowSpan="3" ItemsSource="{Binding files}">
+        <ListView SelectedItem="{Binding selectedItem}" MouseDoubleClick="ListView_MouseDoubleClick" Grid.Column="0"  Grid.Row="0" Grid.RowSpan="3" ItemsSource="{Binding files}">
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <StackPanel>
@@ -28,6 +28,11 @@
             </ListView.ItemTemplate>
         </ListView>
         
-        <Button Grid.Column="1" Grid.Row="0" Click="Open">Выбрать папку</Button>
+        <Button Grid.Column="1" Height="40" Width="200" Grid.Row="0" Click="Open">Выбрать папку</Button>
+        <Label Grid.Row="1" Grid.Column="1" VerticalAlignment="Top" HorizontalAlignment="Center">Выберите роль</Label>
+        <ComboBox SelectedValuePath="Content" SelectedValue="{Binding _user.Role}" Grid.Row="1" Grid.Column="1"  Height="40" Width="200" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <ComboBoxItem>guest</ComboBoxItem>
+            <ComboBoxItem>editor</ComboBoxItem>
+        </ComboBox>
     </Grid>
 </Page>
